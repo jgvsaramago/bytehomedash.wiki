@@ -12,7 +12,7 @@ From a blank board to a working screen. More detail on every step is in [`device
 Then, on either board, name the screen and allow passwordless sudo (the app's Restart / Shut down buttons need it):
 
 ```sh
-sudo hostnamectl hostname dashboard-sala      # one name per screen
+sudo hostnamectl hostname dashboard-living-room      # one name per screen
 echo "$USER ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/$USER
 ```
 

@@ -29,7 +29,7 @@ Set the board up with the Flutter SDK, then deploy from the repo root:
 
 ```sh
 sudo FLUTTER_SDK=1 sh setup.sh              # on the board, once
-tool/deploy.sh pi@dashboard-sala.local      # from your computer
+tool/deploy.sh pi@dashboard-living-room.local      # from your computer
 ```
 
 `deploy.sh` syncs the source to the board and builds there. It uses the `pi5` engine on a Pi 5 and `generic` elsewhere. Then it stops the service, replaces `~/bytehomedash/app` and starts it again.
