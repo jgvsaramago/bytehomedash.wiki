@@ -12,8 +12,8 @@ Keep the app and the integration on the **same release**. New app features often
 
 ## Update
 
-1. **Integration:** in HACS, update **ByteHomeDash**, then restart Home Assistant.
-2. **App, on each screen:**
+1. **Integration:** HACS shows an update for **ByteHomeDash**. Update it, then restart Home Assistant.
+2. **App, on each screen:** connect to the screen from your computer ([[Installation]], step 3), then run:
 
    ```sh
    cd ~/src/bytehomedash && git pull

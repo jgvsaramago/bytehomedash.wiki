@@ -1,5 +1,7 @@
 ## First, the logs
 
+Connect to the screen from your computer ([[Installation]], step 3). The logs show what the app is doing and why something fails:
+
 ```sh
 journalctl -u bytehomedash -f              # the app
 journalctl -u linux-voice-assistant -f     # the voice assistant
@@ -14,6 +16,7 @@ systemctl status bytehomedash
 
 ## It doesn't connect to Home Assistant
 
+- **The screen shows no calendar, house or other data:** the settings file is probably missing `HA_URL` or `HA_TOKEN`, or they still start with `#` ([[Installation]], step 5).
 - **Settings:** check `HA_URL` and `HA_TOKEN` in `/etc/bytehomedash.env`, then `sudo systemctl restart bytehomedash`.
 - **Local names:** `homeassistant.local` needs mDNS; `setup.sh` installs it. Try the IP address instead.
 - **Integration:** make sure it's installed, added under *Devices & services* and on the same release as the app.

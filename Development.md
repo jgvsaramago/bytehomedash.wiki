@@ -21,7 +21,7 @@ Changes to other projects live in forks, each with a `BYTEHOMEDASH.md` that expl
 flutter run -d macos     # or linux, chrome…
 ```
 
-It asks for a Home Assistant URL and token on first start. For demo data instead of a real Home Assistant, run with `--demo` (or `DEMO=true`; `?demo=true` on the web build).
+Give it your Home Assistant with the `HA_URL` and `HA_TOKEN` environment variables, or `--ha-url=…` and `--ha-token=…` (`?ha-url=…&ha-token=…` on the web build). For demo data instead of a real Home Assistant, run with `--demo` (or `DEMO=true`; `?demo=true` on the web build).
 
 ## Building and running on a board
 

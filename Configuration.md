@@ -7,7 +7,7 @@ Uncomment the lines you use: an empty value counts as set. Then run `sudo system
 | Key | What it is |
 |---|---|
 | `HA_URL` | Home Assistant's address, e.g. `http://homeassistant.local:8123`. |
-| `HA_TOKEN` | A long-lived access token (your profile → Security). Without `HA_URL`/`HA_TOKEN`, the screen asks on first start. |
+| `HA_TOKEN` | A long-lived access token (your profile → Security). **Required**, with `HA_URL`: without them the screen shows no data. |
 | `MQTT_HOST`, `MQTT_PORT`, `MQTT_USERNAME`, `MQTT_PASSWORD` | The MQTT broker, for the screen's device in Home Assistant. |
 | `DOOR_HOST`, `DOOR_USER`, `DOOR_PASSWORD` | The Hikvision door station (video, opening the door). **The intercom is optional:** without `DOOR_HOST` the screen has none ([[Intercom]]). Optional: `DOOR_PORT`, `DOOR_CHANNEL`, `DOOR_NO`. |
 | `INDOOR_HOST`, `INDOOR_USER`, `INDOOR_PASSWORD` | The Hikvision indoor station (call state). Optional: `INDOOR_PORT` (default 8000). |
