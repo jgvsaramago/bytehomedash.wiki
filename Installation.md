@@ -147,7 +147,7 @@ The screen follows Home Assistant's language. To choose another, tap the clock a
 ## What next
 
 - **Adjust what the screen shows** in the ByteHomeDash panel in Home Assistant ([[Home Assistant integration]]).
-- **Voice assistant:** plug in a reSpeaker, run the setup again (step 4, last line) and add the screen to Home Assistant ([[Voice assistant]]).
+- **Voice assistant:** plug in a reSpeaker, run the setup again (step 4, last line), add the screen to Home Assistant and **give your conversation agent the ByteHomeDash tools** ([[Voice assistant]]); without the tools, the assistant can't plan meals, open Cooking mode or know who is speaking.
 - **Intercom:** a Hikvision door station, now or later ([[Intercom]]).
 - **More screens:** repeat steps 2 to 6 with another name. Every screen shares the same settings and family data.
 - **Updates:** see [[Updating]].

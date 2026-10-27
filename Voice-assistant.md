@@ -14,6 +14,7 @@ The screen can be a voice assistant. You talk to it with a wake word and the con
 1. **Plug the reSpeaker into a USB port** on the board, then run the setup (again, if the board is already set up): connect to the board ([[Installation]], step 3) and run `cd ~/src/bytehomedash/device && sudo sh setup.sh`. Near the end it prints `voice assistant on` and the address to use in the next step.
 2. **Add it to Home Assistant:** *Settings → Devices & services → Add integration → ESPHome*, with the screen's IP address and port **6053**. Home Assistant may also offer it as discovered.
 3. **Choose its Assist pipeline** on the new device's page in Home Assistant.
+4. **Give the agent the ByteHomeDash tools.** This step matters: without it the assistant can control your devices, but it can't plan meals, open Cooking mode, show web results as cards, leave messages, use each person's own calendar or know who is speaking. See [Turn on the agent tools](#turn-on-the-agent-tools) below.
 
 ### What the setup does with the reSpeaker
 
@@ -28,7 +29,19 @@ Without a reSpeaker, sound plays through the monitor over HDMI. If you plug one 
 
 ## Agent tools (ByteHomeDash LLM API)
 
-With an LLM conversation agent, the integration adds tools for what Home Assistant's own Assist can't do. Enable them in the agent's options: under *Control Home Assistant*, select **ByteHomeDash** next to Assist. For web results, also turn on the agent's web search.
+With an LLM conversation agent, the integration adds tools for what Home Assistant's own Assist can't do. Speaker identification goes through them too: the agent learns who is speaking, with their calendar and to-do list, only when these tools are on.
+
+### Turn on the agent tools
+
+You need an **LLM conversation agent**, from an AI integration such as OpenAI, Anthropic, Google Gemini or Ollama. Home Assistant's built-in agent can't use tools.
+
+1. **Open the agent's options:** *Settings → Devices & services*, open your AI integration and click the ⚙ (configure) button next to the conversation agent.
+2. **Under *Control Home Assistant*, select both Assist and ByteHomeDash.** Assist controls your devices and lists; ByteHomeDash adds the tools below. Click **Submit**.
+3. **For web results as cards,** also turn on the agent's web search in the same options, if your AI integration has one.
+4. **Use this agent in the screen's pipeline:** *Settings → Voice assistants*, open the pipeline you chose for the screen and set its *Conversation agent* to this agent.
+5. **For "my calendar" and "my list",** set each person's personal calendar and to-do list in the ByteHomeDash panel (*People*), and expose them to Assist (*Settings → Voice assistants → Expose*).
+
+To check: ask the screen *"show the calendar"*. If the Calendar page opens, the tools are on.
 
 | Ask for… | Tool | On the screen |
 |---|---|---|
