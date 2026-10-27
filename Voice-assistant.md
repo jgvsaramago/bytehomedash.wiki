@@ -32,7 +32,7 @@ With an LLM conversation agent, the integration adds tools for what Home Assista
 
 What each tool did shows as a row under the answer. Events and tasks get *Undo*, a meal that would be replaced gets *Yes / No*, sent pages get *Someone else* and doorbell calls get *See history*.
 
-Nothing triggered by voice unlocks, opens or buys anything.
+None of the ByteHomeDash tools unlocks, opens or buys anything.
 
 ## Who is speaking (speaker identification)
 
@@ -43,4 +43,4 @@ The assistant can recognise household members by voice, locally on the board, so
 - **Personal data:** set each person's personal calendar and to-do list in the panel, and expose them to Assist.
 - **On screen:** the Assistant shows who it recognised.
 
-It's a convenience, not a password: voice never unlocks, disarms or reveals anything sensitive, and an unrecognised voice gets generic answers.
+Recognition is a convenience, not a password. The agent is told it's a similarity match and never to use it to unlock, open, disarm or buy anything, or to reveal anything sensitive; with an unrecognised voice, it's told not to guess who it is or use anyone's personal data.
