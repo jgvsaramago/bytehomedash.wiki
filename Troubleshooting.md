@@ -40,7 +40,8 @@ A red banner at the top of the screen says why: SDK missing, wrong password, ind
 
 ## The voice assistant doesn't react
 
-- **reSpeaker:** it must be plugged in when `setup.sh` runs; the voice assistant is only enabled with it. Re-run `setup.sh` after plugging it in.
+- **reSpeaker:** it must be plugged in when `setup.sh` runs; the voice assistant is only switched on with it. Re-run `setup.sh` after plugging it in (or after swapping it).
+- **No sound from the reSpeaker's speaker:** re-run `setup.sh` with it plugged in; it makes it the default output and turns up its hardware volume.
 - **Home Assistant:** the satellite must be added to the ESPHome integration (port 6053) and have an Assist pipeline.
 - **Tools:** for the agent tools, select **ByteHomeDash** in the conversation agent's *Control Home Assistant* options ([[Voice assistant]]).
 

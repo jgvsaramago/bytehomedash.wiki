@@ -32,7 +32,8 @@ Tested monitors:
 
 ## Voice (optional)
 
-- A **Seeed reSpeaker XVF3800** (USB): microphone array with echo cancellation, plus a speaker output. Without it the screen works fully by touch, and the Assistant can still be typed to.
+- A **Seeed reSpeaker XVF3800** (USB): microphone array with echo cancellation, plus a speaker output. Plug it in before running the setup, which then uses it for the microphone and for all the screen's sound ([[Voice assistant]]).
+- Without it the screen works fully by touch, the Assistant can still be typed to, and sound plays through the monitor's speakers over HDMI.
 
 ## Intercom (optional)
 

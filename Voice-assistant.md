@@ -8,9 +8,20 @@ The screen can be a voice assistant. You talk to it with a wake word and the con
 
 ## Set up
 
-1. Plug in the reSpeaker and run `setup.sh` again. It installs and enables the voice assistant only when the reSpeaker is present.
-2. In Home Assistant: *Settings → Devices & services → Add integration → ESPHome*, with the screen's IP and port **6053**. Home Assistant may also discover it.
-3. Choose the satellite's Assist pipeline in its device page.
+1. **Plug the reSpeaker into a USB port** on the board, then run the setup (again, if the board is already set up): connect to the board ([[Installation]], step 3) and run `cd ~/src/bytehomedash/device && sudo sh setup.sh`. Near the end it prints `voice assistant on` and the address to use in the next step.
+2. **Add it to Home Assistant:** *Settings → Devices & services → Add integration → ESPHome*, with the screen's IP address and port **6053**. Home Assistant may also offer it as discovered.
+3. **Choose its Assist pipeline** on the new device's page in Home Assistant.
+
+### What the setup does with the reSpeaker
+
+The reSpeaker isn't picked up by itself when you plug it in: the setup looks for it, and sets everything up when it finds it.
+
+- **Microphone:** the reSpeaker's processed voice channel (echo-cancelled, so the screen hears you over its own sound) becomes the board's microphone, named "reSpeaker Voice".
+- **Speaker:** the reSpeaker's speaker output becomes the default for **all** the screen's sound: the assistant's answers, the doorbell, music and the browser.
+- **Volume:** it turns the reSpeaker's own hardware volume to the maximum (it starts quiet) and saves it, so it survives restarts and unplugging.
+- **Voice assistant:** it switches the voice assistant on. It's always installed, but stays off without a reSpeaker.
+
+Without a reSpeaker, sound plays through the monitor over HDMI. If you plug one in later, or swap it for another one, run the setup again.
 
 ## Agent tools (ByteHomeDash LLM API)
 

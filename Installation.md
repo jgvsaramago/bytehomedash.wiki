@@ -105,7 +105,7 @@ git clone https://github.com/jgvsaramago/bytehomedash.git ~/src/bytehomedash
 cd ~/src/bytehomedash/device && sudo sh setup.sh
 ```
 
-The setup installs everything the screen needs: the system packages, the program that draws the app on the display, the boot screen, monitor brightness control, sound, the voice assistant if a reSpeaker microphone is plugged in, and the app itself.
+The setup installs everything the screen needs: the system packages, the program that draws the app on the display, the boot screen, monitor brightness control, sound, the voice assistant (switched on only if a reSpeaker is plugged in, see [[Voice assistant]]), and the app itself.
 
 **It takes a while** (part of it is built on the board). It's finished when the last line says `== done`. If it stops with an error, run the last line again: the setup is safe to repeat, and skips what's already done.
 
