@@ -16,7 +16,7 @@ The intercom is optional, per screen. A screen without one works fully; it simpl
 
 What decides it is `DOOR_HOST` in `/etc/bytehomedash.env`: with it, the screen has an intercom; without it, it doesn't.
 
-<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/no_intercom_home.png" width="32%" alt="Home without an intercom: a camera in its place"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/no_intercom_home.png" width="32%" alt="Home without an intercom: a camera in its place"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/no_intercom_settings.png" width="32%" alt="Settings: the intercom is off"></p>
 
 ## What it does
 
@@ -60,6 +60,8 @@ SIP_PASSWORD=...               # the indoor station's admin password
 ```
 
 Then `sudo systemctl restart bytehomedash`. A red banner on the screen tells you when the doorbell can't work, and why (SDK missing, wrong password, unreachable…).
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/intercom_tones.png" width="32%" alt="Settings › Intercom: the ringtone and its volume"></p>
 
 ## Hikvision HCNetSDK
 

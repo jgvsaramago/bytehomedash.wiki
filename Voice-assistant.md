@@ -7,7 +7,7 @@ The screen can be a voice assistant. You talk to it with a wake word and the con
 - **The app** follows the satellite and shows the conversation. It shows the answer as it's spoken, rows for the devices the agent acted on and the results of its tools.
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant.png" width="32%" alt="The Assistant: it recognised Ana and shows the lights and music it acted on"></p>
-<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant_listening.png" width="32%" alt="Listening after the wake word"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant_results.png" width="32%" alt="Web results as cards"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant_listening.png" width="32%" alt="Listening after the wake word"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant_results.png" width="32%" alt="An answer with a row for each thing its tools did: an event with Undo, a meal to replace, items added, a message, a page sent"></p>
 
 ## Set up
 
