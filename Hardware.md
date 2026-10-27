@@ -28,7 +28,7 @@ Tested monitors:
 
 | Monitor | Connection | Brightness control | On/off control |
 |---|---|---|---|
-| UPERFECT UMAX 22 | HDMI + USB (touch) | Yes (DDC/CI) | Yes (DDC/CI) |
+| [UPERFECT UMAX 22](https://uperfect.com/products/22-inch-monitor?variant=40452206002248) | HDMI + USB (touch) | Yes (DDC/CI) | Yes (DDC/CI) |
 
 ## Voice (optional)
 
