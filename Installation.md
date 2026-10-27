@@ -56,8 +56,10 @@ The screen needs a "Lite" or "Minimal" system, without a desktop: the app draws 
 
 ### Radxa Rock 5B
 
-1. Go to Armbian's **[Rock 5B page](https://www.armbian.com/rock-5b/)** and download **Debian Trixie Minimal** with the **current** kernel. Don't use the *vendor* (Rockchip) kernel: its graphics driver doesn't work well with the app.
-2. Write the image to the microSD card with **[Raspberry Pi Imager](https://www.raspberrypi.com/software/)** (*Choose OS → Use custom*) or [balenaEtcher](https://etcher.balena.io/).
+1. On your computer, install **[Armbian Imager](https://imager.armbian.com)**, Armbian's own flasher, and open it.
+2. Choose the board **Radxa ROCK 5B**, the image **Debian Trixie Minimal** with the **current** kernel, and your microSD card, then write it. Don't pick the *vendor* (Rockchip) kernel: its graphics driver doesn't work well with the app.
+
+   Prefer to download the image yourself? Get it from Armbian's [Rock 5B page](https://www.armbian.com/rock-5b/) and write it with [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (*Choose OS → Use custom*) or [balenaEtcher](https://etcher.balena.io/).
 3. Put the card in the board, connect the monitor and a **network cable**, and power it on.
 4. Find the board's address: look for a new device in your router's list of connected devices, or connect a USB keyboard and read the address on the monitor.
 5. Connect from your computer's terminal (use the address you found):
