@@ -18,7 +18,7 @@ Keep the app and the integration on the **same release**. New app features often
    ```sh
    cd ~/src/bytehomedash && git pull
    sh device/install-app.sh            # latest release
-   sh device/install-app.sh v0.12.0    # or a given one
+   sh device/install-app.sh v0.1.0    # or a given one
    ```
 
    It picks the right build for the board, checks the download against the release's `SHA256SUMS`, stops the app, replaces it and starts it again. No Flutter SDK is needed on the board.

@@ -22,7 +22,7 @@ Set them as environment variables: `sudo NAME=value sh setup.sh`.
 | Variable | Default | What it does |
 |---|---|---|
 | `ROTATION` | `270` | flutter-pi's rotation. The default suits a portrait panel that scans out landscape. |
-| `APP_VERSION` | latest | The release to install, e.g. `v0.12.0`. `none` leaves the app as it is. |
+| `APP_VERSION` | latest | The release to install, e.g. `v0.1.0`. `none` leaves the app as it is. |
 | `FLUTTER_SDK=1` | off | Installs the Flutter SDK on the board, to build the app there ([[Development]]). |
 | `FLUTTER_VERSION` | `3.44.6` | The Flutter SDK version, with `FLUTTER_SDK=1`. |
 | `REBUILD_FLUTTER_PI=1` | off | Rebuilds flutter-pi even if it's already installed. |
