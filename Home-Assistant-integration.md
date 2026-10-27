@@ -14,29 +14,29 @@ HACS offers updates when a new [release](https://github.com/jgvsaramago/bytehome
 
 ## The panel
 
-On first start the integration fills every setting with a best guess from your Home Assistant. Guessed values are marked **Automático**. Changing one fixes your choice, after a confirmation; you can also hand it back to the automatic choice.
+On first start the integration fills every setting with a best guess from your Home Assistant. Guessed values are marked **Automatic**. Changing one fixes your choice, after a confirmation; you can also hand it back to the automatic choice.
 
 | Section | What you set |
 |---|---|
-| **Família / Pessoas** | The household members: name, colour, personal calendar, personal to-do list, voice id (for speaker identification) and their Home Assistant person (for sending pages to their phone). |
-| **Calendários** | Other calendars to show, such as holidays and shared calendars. |
-| **Listas** | The to-do lists in Listas, such as Compras. |
-| **Divisões** | The rooms (from Home Assistant's areas) and what each shows. |
-| **Casa** | Scenes, locks and gates, cameras, alarm and water heater. |
-| **Energia** | The energy flow (solar, battery, grid) and the individual consumers. |
-| **Meteorologia** | The weather entity and an optional weather station. |
-| **Carros** | Electric or fuel cars and their entities. |
-| **Aspiradores** | Robot vacuums and their entities. |
-| **Assistente de voz** | The assistant's name and settings. |
+| **Family / People** | The household members: name, colour, personal calendar, personal to-do list, voice id (for speaker identification) and their Home Assistant person (for sending pages to their phone). |
+| **Other calendars** | Other calendars to show, such as holidays and shared calendars. |
+| **Lists** | The to-do lists in Lists, such as Shopping. |
+| **Rooms** | The rooms (from Home Assistant's areas) and what each shows. |
+| **House** | Scenes, locks and gates, cameras, alarm and water heater. |
+| **Energy** | The energy flow (solar, battery, grid) and the individual consumers. |
+| **Weather** | The weather entity and an optional weather station. |
+| **Cars** | Electric or fuel cars and their entities. |
+| **Vacuums** | Robot vacuums and their entities. |
+| **Voice assistant** | The assistant's name and settings. |
 
 The panel also shows which screens are connected right now.
 
 ## Sending pages to a phone
 
-The Assistente can send a web page to a household member's phone, as a notification that opens it. Set up the phone like this:
+The Assistant can send a web page to a household member's phone, as a notification that opens it. Set up the phone like this:
 
 - **Phone:** it needs the Home Assistant Companion app.
-- **Person:** in *Pessoas*, set the member's **Pessoa no Home Assistant**. If you leave it empty, the Home Assistant person with the same name is used.
+- **Person:** in *People*, set the member's **Person in Home Assistant**. If you leave it empty, the Home Assistant person with the same name is used.
 - **Notification service:** that person's device trackers from the Companion app give the `notify.mobile_app_*` service to use.
 
 ## What the screens need from Home Assistant

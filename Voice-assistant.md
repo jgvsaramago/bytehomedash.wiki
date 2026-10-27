@@ -1,4 +1,4 @@
-The screen can be a voice assistant. You talk to it with a wake word and the conversation shows on screen as **Nabu**, the Assistente. It needs a **reSpeaker XVF3800** plugged in by USB.
+The screen can be a voice assistant. You talk to it with a wake word and the conversation shows on screen as **Nabu**, the Assistant. It needs a **reSpeaker XVF3800** plugged in by USB.
 
 ## How it works
 
@@ -18,29 +18,29 @@ With an LLM conversation agent, the integration adds tools for what Home Assista
 
 | Ask for… | Tool | On the screen |
 |---|---|---|
-| "receitas de bacalhau", "aspiradores até 300 €" | `show_web_results` | Web pages as cards (picture, rating, price, time…). |
-| "abre a segunda" | `open_result` | That page opens in the browser. |
-| "envia-me a segunda" | `send_to_phone` | The page goes to the speaker's (or a named person's) phone. |
-| "põe a terceira no jantar de quinta", "planeia os próximos dois dias" | `plan_meals`, `get_meal_plan` | The meals go in Refeições. It asks before replacing a planned meal. |
-| "põe na lista de compras o que falta" | `get_meal_ingredients` | The ingredients of the planned recipes; Assist adds them to the list. |
-| "lê-me a receita passo a passo", "próximo passo" | `show_recipe`, `kitchen_mode` | [Modo cozinha](Using-the-screen#modo-cozinha). |
-| "marca dentista quinta às 15h" | `create_calendar_event` | In the speaker's (or a named person's) own calendar. |
-| "o que há para fazer hoje?", "já tirei o lixo" | `get_chores`, `add_chore`, `complete_chore` | The screens' Tarefas. |
-| "deixa um recado à Ana: …", "visto" | `leave_message`, `mark_messages_seen` | [Recados](Using-the-screen#recados), also sent to the person's phone. |
-| "quem tocou hoje?" | `get_doorbell_calls` | The doorbell calls the screens saw. |
-| "mostra o calendário", "mostra a câmara da porta" | `show_on_screen` | Opens that page. |
+| "cod recipes", "vacuums under 300 €" | `show_web_results` | Web pages as cards (picture, rating, price, time…). |
+| "open the second one" | `open_result` | That page opens in the browser. |
+| "send me the second one" | `send_to_phone` | The page goes to the speaker's (or a named person's) phone. |
+| "put the third one on Thursday's dinner", "plan the next two days" | `plan_meals`, `get_meal_plan` | The meals go in Meals. It asks before replacing a planned meal. |
+| "add what's missing to the shopping list" | `get_meal_ingredients` | The ingredients of the planned recipes; Assist adds them to the list. |
+| "read me the recipe step by step", "next step" | `show_recipe`, `kitchen_mode` | [Cooking mode](Using-the-screen#cooking-mode). |
+| "book the dentist on Thursday at 3 pm" | `create_calendar_event` | In the speaker's (or a named person's) own calendar. |
+| "what's there to do today?", "I took out the rubbish" | `get_chores`, `add_chore`, `complete_chore` | The screens' Tasks. |
+| "leave a message for Ana: …", "seen" | `leave_message`, `mark_messages_seen` | [Messages](Using-the-screen#messages), also sent to the person's phone. |
+| "who rang today?" | `get_doorbell_calls` | The doorbell calls the screens saw. |
+| "show the calendar", "show the door camera" | `show_on_screen` | Opens that page. |
 
-What each tool did shows as a row under the answer. Events and tasks get *Desfazer*, a meal that would be replaced gets *Sim / Não*, sent pages get *Outra pessoa* and doorbell calls get *Ver histórico*.
+What each tool did shows as a row under the answer. Events and tasks get *Undo*, a meal that would be replaced gets *Yes / No*, sent pages get *Someone else* and doorbell calls get *See history*.
 
 Nothing triggered by voice unlocks, opens or buys anything.
 
 ## Who is speaking (speaker identification)
 
-The assistant can recognise household members by voice, locally on the board, so "o meu calendário" means the speaker's own.
+The assistant can recognise household members by voice, locally on the board, so "my calendar" means the speaker's own.
 
 - **Recognition:** NVIDIA TitaNet-small runs on the CPU, in about 0.1 s per request. Only voice prints are stored, never recordings.
-- **Registering voices:** on the screen, go to *Definições → Assistente de voz → Vozes reconhecidas*. Each person reads five phrases. This also fills in their voice id in the panel's *Pessoas*.
+- **Registering voices:** on the screen, go to *Settings → Voice assistant → Recognised voices*. Each person reads five phrases. This also fills in their voice id in the panel's *People*.
 - **Personal data:** set each person's personal calendar and to-do list in the panel, and expose them to Assist.
-- **On screen:** the Assistente shows who it recognised.
+- **On screen:** the Assistant shows who it recognised.
 
 It's a convenience, not a password: voice never unlocks, disarms or reveals anything sensitive, and an unrecognised voice gets generic answers.

@@ -5,9 +5,9 @@
 ## What it does
 
 - **The household at a glance:** the house, this week's calendar, today's tasks, meals and shopping list.
-- **Pages:** Calendário, Tarefas, Refeições, Listas, Casa and Música. Casa covers rooms, climate, energy, cars, vacuums and cameras.
+- **Pages:** Calendar, Tasks, Meals, Lists, House and Music. House covers rooms, climate, energy, cars, vacuums and cameras.
 - **Intercom:** answer a Hikvision door station from the screen, with live video, two-way audio and door opening. Every ring is kept in a call history with a picture.
-- **Voice assistant on screen (Nabu):** the answer appears as it's spoken, and web results show as cards. You can send pages to a phone, follow recipes in Modo cozinha and leave messages (Recados) for the family. It also recognises who is speaking.
+- **Voice assistant on screen (Nabu):** the answer appears as it's spoken, and web results show as cards. You can send pages to a phone, follow recipes in Cooking mode and leave messages for the family for the family. It also recognises who is speaking.
 - **A browser:** floating, modal or full screen, with its own volume.
 - **The screen in Home Assistant:** brightness, on/off, theme, volume and the board's sensors, over MQTT.
 

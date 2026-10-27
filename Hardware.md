@@ -32,7 +32,7 @@ Tested monitors:
 
 ## Voice (optional)
 
-- A **Seeed reSpeaker XVF3800** (USB): microphone array with echo cancellation, plus a speaker output. Without it the screen works fully by touch, and the Assistente can still be typed to.
+- A **Seeed reSpeaker XVF3800** (USB): microphone array with echo cancellation, plus a speaker output. Without it the screen works fully by touch, and the Assistant can still be typed to.
 
 ## Intercom (optional)
 
@@ -43,4 +43,4 @@ Tested monitors:
 
 - A recent Home Assistant (2024.8 or later), with [HACS](https://hacs.xyz/) to install the integration.
 - An MQTT broker (such as the Mosquitto add-on) if you want the screen's controls and sensors in Home Assistant.
-- For the voice assistant: an Assist pipeline with a conversation agent. An LLM agent is needed for the agent tools (cards, Modo cozinha, Recados…).
+- For the voice assistant: an Assist pipeline with a conversation agent. An LLM agent is needed for the agent tools (cards, Cooking mode, Messages…).
