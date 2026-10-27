@@ -9,7 +9,7 @@ systemctl status bytehomedash
 ## The screen stays black or the app keeps restarting
 
 - **Service and errors:** `systemctl status bytehomedash`, then the log above.
-- **Rock 5B:** use the *current* (mainline) Armbian kernel, not *vendor*. The log line "Could not create drmdev from …" is harmless: flutter-pi tries both DRM devices.
+- **Rock 5B:** use the *current* (mainline) Armbian kernel, not the *vendor* (Rockchip) one. The log line "Could not create drmdev from …" is harmless: flutter-pi tries both DRM devices.
 - **Rotation:** if the display is rotated wrongly, set `ROTATION` and re-run `setup.sh`.
 
 ## It doesn't connect to Home Assistant

@@ -4,7 +4,7 @@ From a blank board to a working screen. More detail on every step is in [`device
 
 **Raspberry Pi 5:** flash *Raspberry Pi OS Lite (64-bit, Trixie)* with Raspberry Pi Imager. Set the hostname, user and SSH key there.
 
-**Rock 5B:** use *Armbian Debian Trixie Minimal* with the **current** kernel. The RK3588 boots only from SPI flash, eMMC or microSD, so:
+**Rock 5B:** use *Armbian Debian Trixie Minimal* with the **current** (mainline) kernel, not the *vendor* (Rockchip) kernel: its closed GPU driver doesn't work well with flutter-pi. The RK3588 boots only from SPI flash, eMMC or microSD, so:
 1. Flash the image to a microSD card and boot from it, with the NVMe fitted.
 2. Run `sudo armbian-install`, choose *Boot from SPI – system on SATA, USB or NVMe*, pick the NVMe, then **Boot from SPI/MTD flash**. It sits at about 95% for several minutes; don't interrupt it.
 3. Power off, remove the card and boot.

@@ -14,7 +14,7 @@ Two boards are supported and tested.
 Any other 64-bit ARM board with a mainline Mesa GPU driver may work with the `generic` build, but it isn't tested.
 
 **Rock 5B notes**
-- Use the Armbian image with the *current* (mainline) kernel, not *vendor*. The vendor image's closed GPU driver doesn't work well with flutter-pi.
+- Use the Armbian image with the *current* (mainline) kernel, not the *vendor* (Rockchip) one. The vendor image's closed GPU driver doesn't work well with flutter-pi.
 - Power it from a 5 V / 5 A USB-C supply, such as the Raspberry Pi 5 one. Its bootloader doesn't negotiate USB-PD, and 5 V at 3 A browns out under load.
 - Fit a heatsink.
 
