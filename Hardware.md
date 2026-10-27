@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> **No desktop needed.** The app draws straight to the display through Linux DRM/KMS with [flutter-pi](https://github.com/ardera/flutter-pi): no X11, no Wayland, no window manager, and not a web page in a kiosk browser. Install a **Lite / Minimal OS without a graphical interface**: the board's CPU, GPU and memory go to the dashboard instead of a desktop, it boots faster and there's less to break.
-
 ## Boards
 
 Two boards are supported and tested.

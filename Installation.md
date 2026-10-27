@@ -2,9 +2,6 @@ From a blank board to a working screen. More detail on every step is in [`device
 
 ## 1. Install the OS
 
-> [!IMPORTANT]
-> **No desktop needed.** The app draws straight to the display through Linux DRM/KMS with [flutter-pi](https://github.com/ardera/flutter-pi): no X11, no Wayland, no window manager, and not a web page in a kiosk browser. Install a **Lite / Minimal OS without a graphical interface**: the board's CPU, GPU and memory go to the dashboard instead of a desktop, it boots faster and there's less to break.
-
 **Raspberry Pi 5:** flash *Raspberry Pi OS Lite (64-bit, Trixie)* with Raspberry Pi Imager. Set the hostname, user and SSH key there.
 
 **Rock 5B:** use *Armbian Debian Trixie Minimal* with the **current** (mainline) kernel, not the *vendor* (Rockchip) kernel: its closed GPU driver doesn't work well with flutter-pi. The RK3588 boots only from SPI flash, eMMC or microSD, so:

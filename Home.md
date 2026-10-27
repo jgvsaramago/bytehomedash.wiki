@@ -4,6 +4,7 @@
 
 ## What it does
 
+- **Straight to the screen, no desktop:** the app draws straight to the display through DRM/KMS, so a Lite/Minimal OS without a graphical interface is all it needs, and the board's resources go to the dashboard.
 - **The household at a glance:** the house, this week's calendar, today's tasks, meals and shopping list.
 - **Pages:** Calendar, Tasks, Meals, Lists, House and Music. House covers rooms, climate, energy, cars, vacuums and cameras.
 - **Intercom (optional):** answer a Hikvision door station from the screen, with live video, two-way audio and door opening. Every ring is kept in a call history with a picture.
