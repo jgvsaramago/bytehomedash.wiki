@@ -1,0 +1,51 @@
+The screen can answer a **Hikvision** video intercom on its own, without Home Assistant or Asterisk in the call path.
+
+Tested with a DS-KV8413 door station and a DS-KH8350 indoor station. Other Hikvision models that speak the same protocols may work.
+
+## What it does
+
+- **Ringing:** the screen registers with the indoor station as an **indoor extension** over SIP. A ring arrives as a SIP call, wakes the screen and shows the door.
+- **Talking:** two-way audio through the reSpeaker (or listening only without a microphone).
+- **Opening the door:** from the screen, during or outside a call.
+- **Live video:** from the door station's RTSP stream, hardware-decoded on the Rock 5B.
+- **Call history:** every ring with a picture of who rang, whether it was answered (on the screen or the indoor station) and whether the door was opened.
+- **Who answered on the indoor station:** read through Hikvision's HCNetSDK.
+
+## The intercom network
+
+The intercom devices usually sit on their own network. The board needs a port on it with a **static address and no gateway**, next to its normal home connection.
+
+`setup.sh` can configure it:
+
+```sh
+# Rock 5B: match the ports by MAC address
+sudo INTERCOM_ADDR=192.168.100.201/24 HOME_MAC=aa:bb:… INTERCOM_MAC=cc:dd:… sh setup.sh
+# Pi 5: an existing NetworkManager connection
+sudo INTERCOM_ADDR=192.168.100.201/24 INTERCOM_CON="Wired connection 1" sh setup.sh
+```
+
+## Settings
+
+In `/etc/bytehomedash.env`:
+
+```sh
+DOOR_HOST=192.168.100.1        # door station
+DOOR_USER=admin
+DOOR_PASSWORD=...
+INDOOR_HOST=192.168.100.2      # indoor station
+INDOOR_USER=admin
+INDOOR_PASSWORD=...
+SIP_SERVER=192.168.100.2       # the indoor station
+SIP_NUMBER=...                 # the extension number it provisioned
+SIP_PASSWORD=...               # the indoor station's admin password
+```
+
+Then `sudo systemctl restart bytehomedash`. A red banner on the screen tells you when the doorbell can't work, and why (SDK missing, wrong password, unreachable…).
+
+## Hikvision HCNetSDK
+
+The SDK is Hikvision's proprietary library, so it isn't in the repository. Hikvision publishes it only for x86 Linux and Windows, not for 64-bit ARM.
+
+`setup.sh` downloads the aarch64 build from [pergolafabio/Hikvision-Addons](https://github.com/pergolafabio/Hikvision-Addons), pinned to one commit and checked file by file against `device/hcnetsdk/SHA256SUMS`. It installs it to `/opt/hcnetsdk`. Set `HIK_SDK=0` to skip it.
+
+Without the SDK, rings still arrive over SIP. The screen just can't tell when someone answered on the indoor station.
