@@ -15,6 +15,7 @@ The interface is in English and Portuguese. It follows Home Assistant's language
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/home.png" width="32%" alt="Home"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/calendar.png" width="32%" alt="Calendar, week view"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/tasks.png" width="32%" alt="Tasks per person"></p>
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/meals.png" width="32%" alt="The week's meals"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/lists.png" width="32%" alt="The shopping list"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/music.png" width="32%" alt="Music"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/calendar_day.png" width="32%" alt="Calendar, day view with a mini month"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/calendar_month.png" width="32%" alt="Calendar, month view"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/calendar_agenda.png" width="32%" alt="Calendar, agenda view"></p>
 
 **Adding and editing:** tap **+** or any item to open its window, with the on-screen keyboard where you type.
 
@@ -25,6 +26,7 @@ The interface is in English and Portuguese. It follows Home Assistant's language
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/room.png" width="32%" alt="A room: lights, blinds, air conditioning, window"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/climate.png" width="32%" alt="All the air conditioners"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/forecast.png" width="32%" alt="The weather forecast"></p>
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/history.png" width="32%" alt="A value's history"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/house.png" width="32%" alt="House"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/camera.png" width="32%" alt="A camera, with the others below"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/vacuum.png" width="32%" alt="A robot vacuum: map, rooms and cleaning options"></p>
 
 ## Assistant (Nabu)
 
@@ -49,6 +51,8 @@ A recipe one step at a time, large enough to read from across the kitchen. Open 
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/cooking.png" width="32%" alt="Cooking mode, a step with a timer"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/bubbles.png" width="32%" alt="The browser and Cooking mode minimised to bubbles"></p>
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/cooking_ingredients.png" width="32%" alt="Cooking mode, ingredients for 4 people"></p>
+
 ## Messages
 
 Messages for the family, left by voice ("leave a message for Ana: dinner is in the oven", or "… for everyone") or written by hand: *Write a message…* in Lists › Messages asks who it's for, the text, who it's from and whether it also goes to their phone.
@@ -68,6 +72,8 @@ A web browser in a window: floating (drag and resize), modal or full screen. It 
 - **⋮ menu:** *Add to a meal* puts the page in the meal plan with its link (the dish comes from the page title; it warns before replacing a planned meal), *Send to phone* sends it to a household member's phone, and *Home page*.
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/browser.png" width="32%" alt="The browser in a floating window"></p>
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/browser_menu.png" width="32%" alt="The ⋮ menu"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/browser_add_meal.png" width="32%" alt="Adding the page to a meal"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/browser_settings.png" width="32%" alt="Settings › Web browser"></p>
 
 ## The screen in Home Assistant
 

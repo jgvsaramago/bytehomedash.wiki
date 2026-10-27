@@ -7,6 +7,7 @@ The screen can be a voice assistant. You talk to it with a wake word and the con
 - **The app** follows the satellite and shows the conversation. It shows the answer as it's spoken, rows for the devices the agent acted on and the results of its tools.
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant.png" width="32%" alt="The Assistant: it recognised Ana and shows the lights and music it acted on"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant_listening.png" width="32%" alt="Listening after the wake word"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant_results.png" width="32%" alt="Web results as cards"></p>
 
 ## Set up
 
@@ -47,6 +48,8 @@ What each tool did shows as a row under the answer. Events and tasks get *Undo*,
 
 None of the ByteHomeDash tools unlocks, opens or buys anything.
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant_phone_chooser.png" width="32%" alt=""Who should I send it to?" when the voice wasn't recognised"></p>
+
 ## Who is speaking (speaker identification)
 
 The assistant can recognise household members by voice, locally on the board, so "my calendar" means the speaker's own.
@@ -59,3 +62,5 @@ The assistant can recognise household members by voice, locally on the board, so
 Recognition is a convenience, not a password. The agent is told it's a similarity match and never to use it to unlock, open, disarm or buy anything, or to reveal anything sensitive; with an unrecognised voice, it's told not to guess who it is or use anyone's personal data.
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/voice_enrol.png" width="32%" alt="Registering a voice: reading a phrase while it records"></p>
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/voices.png" width="32%" alt="Settings › Recognised voices"></p>

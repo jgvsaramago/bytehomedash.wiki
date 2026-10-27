@@ -136,7 +136,11 @@ To save: press **Ctrl+O**, then **Enter**. To close the editor: **Ctrl+X**.
 sudo reboot
 ```
 
-You'll see the boot screen with a progress bar, then the app. Within a few seconds it shows your calendar, the house and so on. If it doesn't, see [[Troubleshooting]].
+You'll see the boot screen with a progress bar, then the app.
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/boot.png" width="24%" alt="The boot screen"></p>
+
+ Within a few seconds it shows your calendar, the house and so on. If it doesn't, see [[Troubleshooting]].
 
 The screen follows Home Assistant's language. To choose another, tap the clock at the top to open *Settings*.
 

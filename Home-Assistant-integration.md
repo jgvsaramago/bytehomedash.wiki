@@ -22,6 +22,8 @@ HACS offers updates when a new [release](https://github.com/jgvsaramago/bytehome
 
 On first start the integration fills every setting with a best guess from your Home Assistant. Guessed values are marked **Automatic**. Changing one fixes your choice, after a confirmation; you can also hand it back to the automatic choice.
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_automatic.png" width="60%" alt="Turning automatic fill back on asks first"></p>
+
 | Section | What you set |
 |---|---|
 | **Family / People** | The household members: name, colour, personal calendar, personal to-do list, voice id (for speaker identification) and their Home Assistant person (for sending pages to their phone). |
@@ -43,6 +45,7 @@ Some of the sections:
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_people.png" width="32%" alt="Family: the household members"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_rooms.png" width="32%" alt="Rooms"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_lists.png" width="32%" alt="Lists"></p>
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_house.png" width="32%" alt="House: scenes, locks and cameras"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_energy.png" width="32%" alt="Energy"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_cars.png" width="32%" alt="Cars"></p>
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_vacuums.png" width="32%" alt="Robot vacuums"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_mobile.png" width="32%" alt="The panel on a phone"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_voice.png" width="60%" alt="Voice assistant: the satellite, the assistant and each person's phone"></p>
 
 ## Sending pages to a phone
 

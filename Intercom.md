@@ -16,6 +16,8 @@ The intercom is optional, per screen. A screen without one works fully; it simpl
 
 What decides it is `DOOR_HOST` in `/etc/bytehomedash.env`: with it, the screen has an intercom; without it, it doesn't.
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/no_intercom_home.png" width="32%" alt="Home without an intercom: a camera in its place"></p>
+
 ## What it does
 
 - **Ringing:** the screen registers with the indoor station as an **indoor extension** over SIP. A ring arrives as a SIP call, wakes the screen and shows the door.
@@ -26,6 +28,7 @@ What decides it is `DOOR_HOST` in `/etc/bytehomedash.env`: with it, the screen h
 - **Who answered on the indoor station:** read through Hikvision's HCNetSDK.
 
 <p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/intercom.png" width="32%" alt="A doorbell ring"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/intercom_history.png" width="32%" alt="The door call history"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/intercom_call.png" width="32%" alt="During a call"></p>
 
 ## The intercom network
 

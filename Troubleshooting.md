@@ -29,6 +29,8 @@ The app and the integration are probably on different releases. Update both ([[U
 
 A red banner at the top of the screen says why: SDK missing, wrong password, indoor station unreachable…
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/doorbell_banner.png" width="32%" alt="The red banner when the doorbell can't reach the screen"></p>
+
 - **Network:** the board needs its port on the intercom network ([[Intercom]]). Check with `ping` to the indoor station.
 - **Settings:** check `SIP_SERVER`, `SIP_NUMBER` and `SIP_PASSWORD`.
 - **Lockout:** a wrong password locks Hikvision logins for a while. The app only retries every 10 minutes, so it doesn't extend the lockout.
