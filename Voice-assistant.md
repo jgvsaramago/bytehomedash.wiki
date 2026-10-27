@@ -6,6 +6,8 @@ The screen can be a voice assistant. You talk to it with a wake word and the con
 - **Home Assistant** runs the Assist pipeline: speech-to-text, the conversation agent and text-to-speech.
 - **The app** follows the satellite and shows the conversation. It shows the answer as it's spoken, rows for the devices the agent acted on and the results of its tools.
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/assistant.png" width="32%" alt="The Assistant: it recognised Ana and shows the lights and music it acted on"></p>
+
 ## Set up
 
 1. **Plug the reSpeaker into a USB port** on the board, then run the setup (again, if the board is already set up): connect to the board ([[Installation]], step 3) and run `cd ~/src/bytehomedash/device && sudo sh setup.sh`. Near the end it prints `voice assistant on` and the address to use in the next step.
@@ -55,3 +57,5 @@ The assistant can recognise household members by voice, locally on the board, so
 - **On screen:** the Assistant shows who it recognised.
 
 Recognition is a convenience, not a password. The agent is told it's a similarity match and never to use it to unlock, open, disarm or buy anything, or to reveal anything sensitive; with an unrecognised voice, it's told not to guess who it is or use anyone's personal data.
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/voice_enrol.png" width="32%" alt="Registering a voice: reading a phrase while it records"></p>

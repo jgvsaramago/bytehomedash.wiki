@@ -13,6 +13,19 @@ The interface is in English and Portuguese. It follows Home Assistant's language
 | **Music** | Music Assistant: what's playing, speakers and the library. |
 | **Settings** | Tap the clock in the header: screen and sound, language, theme (light, dark, automatic), the intercom's tones (or that it's off), the voices the assistant recognises, the browser's settings, and the board (restart, shut down). |
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/home.png" width="32%" alt="Home"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/calendar.png" width="32%" alt="Calendar, week view"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/tasks.png" width="32%" alt="Tasks per person"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/meals.png" width="32%" alt="The week's meals"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/lists.png" width="32%" alt="The shopping list"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/music.png" width="32%" alt="Music"></p>
+
+**Adding and editing:** tap **+** or any item to open its window, with the on-screen keyboard where you type.
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/event_new.png" width="32%" alt="A new calendar event"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/task_new.png" width="32%" alt="A new task"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/item_new.png" width="32%" alt="A new shopping list item"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/meal_edit.png" width="32%" alt="A planned dinner with its recipe: open the site or Cooking mode"></p>
+
+**The house:** tap a room, the air conditioning, the weather or any value for its details.
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/room.png" width="32%" alt="A room: lights, blinds, air conditioning, window"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/climate.png" width="32%" alt="All the air conditioners"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/forecast.png" width="32%" alt="The weather forecast"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/history.png" width="32%" alt="A value's history"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/house.png" width="32%" alt="House"></p>
+
 ## Assistant (Nabu)
 
 The Assistant opens with the wake word or the nav bar button. You can also type to it.
@@ -34,6 +47,8 @@ A recipe one step at a time, large enough to read from across the kitchen. Open 
 - **Minimise (–):** the recipe becomes a bubble with the next timer. Tap the bubble to come back; drag it anywhere, and it springs to the nearest edge.
 - **Leaving mid-recipe:** asks first, offering to minimise instead. The screen stays on while a recipe is open.
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/cooking.png" width="32%" alt="Cooking mode, a step with a timer"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/bubbles.png" width="32%" alt="The browser and Cooking mode minimised to bubbles"></p>
+
 ## Messages
 
 Messages for the family, left by voice ("leave a message for Ana: dinner is in the oven", or "… for everyone") or written by hand: *Write a message…* in Lists › Messages asks who it's for, the text, who it's from and whether it also goes to their phone.
@@ -43,6 +58,8 @@ Messages for the family, left by voice ("leave a message for Ana: dinner is in t
 - **Exceptions:** a doorbell ring comes first. The wake word shows the message in the Assistant instead.
 - **Phones:** messages also go to the person's phone ([[Home Assistant integration]]).
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/message_new.png" width="32%" alt="Writing a new message"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/message_wake.png" width="32%" alt="An unseen message when the screen wakes"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/messages.png" width="32%" alt="Lists › Messages"></p>
+
 ## Browser
 
 A web browser in a window: floating (drag and resize), modal or full screen. It has its own volume, favourites and recent pages. *Minimise* turns it into a bubble while the page and its sound go on.
@@ -50,9 +67,13 @@ A web browser in a window: floating (drag and resize), modal or full screen. It 
 - **Settings › Web browser › Browser settings:** the home page (favourites and search, Home Assistant, or an address of your own), the search engine (DuckDuckGo, Google, Bing or Ecosia) and how it opens by default. The browser always opens that way; the bar can still switch it.
 - **⋮ menu:** *Add to a meal* puts the page in the meal plan with its link (the dish comes from the page title; it warns before replacing a planned meal), *Send to phone* sends it to a household member's phone, and *Home page*.
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/browser.png" width="32%" alt="The browser in a floating window"></p>
+
 ## The screen in Home Assistant
 
 With MQTT set up, each screen appears as a device in Home Assistant:
 - **Screen controls:** the screen as a light (on/off, brightness through DDC/CI), the theme and the volume.
 - **Board controls:** Restart and Shut down buttons.
 - **Vitals:** CPU and GPU load, CPU temperature, memory and disk use, thermal throttling and IP address.
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/settings.png" width="32%" alt="The screen's Settings"></p>

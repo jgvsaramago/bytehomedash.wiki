@@ -18,6 +18,8 @@ HACS offers updates when a new [release](https://github.com/jgvsaramago/bytehome
 
 ## The panel
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_overview.png" width="80%" alt="The ByteHomeDash panel: its sections and the connected screen"></p>
+
 On first start the integration fills every setting with a best guess from your Home Assistant. Guessed values are marked **Automatic**. Changing one fixes your choice, after a confirmation; you can also hand it back to the automatic choice.
 
 | Section | What you set |
@@ -34,6 +36,13 @@ On first start the integration fills every setting with a best guess from your H
 | **Voice assistant** | The assistant's name and settings. |
 
 The panel also shows which screens are connected right now.
+
+
+Some of the sections:
+
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_people.png" width="32%" alt="Family: the household members"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_rooms.png" width="32%" alt="Rooms"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_lists.png" width="32%" alt="Lists"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_house.png" width="32%" alt="House: scenes, locks and cameras"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_energy.png" width="32%" alt="Energy"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_cars.png" width="32%" alt="Cars"></p>
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_vacuums.png" width="32%" alt="Robot vacuums"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/panel_mobile.png" width="32%" alt="The panel on a phone"></p>
 
 ## Sending pages to a phone
 

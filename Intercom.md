@@ -25,6 +25,8 @@ What decides it is `DOOR_HOST` in `/etc/bytehomedash.env`: with it, the screen h
 - **Call history:** every ring with a picture of who rang, whether it was answered (on the screen or the indoor station) and whether the door was opened.
 - **Who answered on the indoor station:** read through Hikvision's HCNetSDK.
 
+<p align="center"><img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/intercom.png" width="32%" alt="A doorbell ring"> <img src="https://github.com/jgvsaramago/bytehomedash/raw/main/docs/screenshots/intercom_history.png" width="32%" alt="The door call history"></p>
+
 ## The intercom network
 
 The intercom devices usually sit on their own network. The board needs a port on it with a **static address and no gateway**, next to its normal home connection.
