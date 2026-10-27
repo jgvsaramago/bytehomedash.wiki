@@ -22,7 +22,13 @@ Any other 64-bit ARM board with a mainline Mesa GPU driver may work with the `ge
 
 - A touch monitor, mounted portrait. The app is laid out for 1440 × 2560 and scales to the panel.
 - HDMI (on the Rock 5B, **HDMI0**).
-- **DDC/CI** support, so the app can set brightness and put the monitor in standby. Tested with an UPERFECT UMAX 22.
+- **DDC/CI** support, so the app can set brightness and put the monitor in standby.
+
+Tested monitors:
+
+| Monitor | Connection | Brightness control | On/off control |
+|---|---|---|---|
+| UPERFECT UMAX 22 | HDMI + USB (touch) | Yes (DDC/CI) | Yes (DDC/CI) |
 
 ## Voice (optional)
 
