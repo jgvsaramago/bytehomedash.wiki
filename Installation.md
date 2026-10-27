@@ -27,7 +27,7 @@ cd ~/src/bytehomedash/device && sudo sh setup.sh
 - **System:** the packages, the patched flutter-pi and the `bytehomedash` service.
 - **Display:** the boot splash and DDC/CI monitor control.
 - **Sound and voice:** audio through PipeWire and the voice assistant (if a reSpeaker is plugged in).
-- **Intercom:** the Hikvision SDK.
+- **Intercom:** the Hikvision SDK, only for a screen with an intercom ([[Intercom]]).
 - **The app:** the latest release.
 - **Settings:** a template for `/etc/bytehomedash.env`, if you don't have one yet.
 
@@ -42,13 +42,17 @@ HA_URL=http://homeassistant.local:8123
 HA_TOKEN=...          # Home Assistant: your profile → Security → Long-lived access tokens
 ```
 
-Add MQTT, the intercom and the SIP extension if you use them ([[Configuration]]). Without `HA_URL` and `HA_TOKEN`, the screen asks for the URL and token on first start.
+Add MQTT if you use it ([[Configuration]]). The intercom is optional: leave its lines out for a screen without one ([[Intercom]]). Without `HA_URL` and `HA_TOKEN`, the screen asks for the URL and token on first start.
 
 ## 4. Install the integration in Home Assistant
 
-1. In HACS, add `https://github.com/jgvsaramago/bytehomedash` as a **custom repository** (type *Integration*) and install **ByteHomeDash**.
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jgvsaramago&repository=bytehomedash&category=integration)
+
+1. Click the button above to open ByteHomeDash in HACS, and install it. Or, by hand: in HACS, add `https://github.com/jgvsaramago/bytehomedash` as a **custom repository** (type *Integration*) and install **ByteHomeDash**.
 2. Restart Home Assistant.
-3. Go to *Settings → Devices & services → Add integration → ByteHomeDash*.
+3. Add the integration: click the button below, or go to *Settings → Devices & services → Add integration → ByteHomeDash*.
+
+   [![Open your Home Assistant instance and start setting up ByteHomeDash.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=bytehomedash)
 4. Open **ByteHomeDash** in the sidebar and check the entities it chose ([[Home Assistant integration]]).
 
 Use the integration and the app from the **same release**.
@@ -63,6 +67,6 @@ The splash shows, then the app. Logs: `journalctl -u bytehomedash -f`.
 
 ## Optional
 
-- **Intercom network:** a static address on its own port, which `setup.sh` can write for you ([[Intercom]]).
+- **Intercom:** a Hikvision door station, its network and settings, added now or later ([[Intercom]]).
 - **Voice assistant:** add the screen to Home Assistant's ESPHome integration ([[Voice assistant]]).
 - **More screens:** repeat with another hostname. All screens share the integration's settings.

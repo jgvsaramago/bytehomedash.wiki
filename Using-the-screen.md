@@ -11,7 +11,7 @@ The interface is in English and Portuguese. It follows Home Assistant's language
 | **Lists** | The to-do lists you chose (such as Shopping), plus [Messages](#messages). |
 | **House** | Rooms, climate, energy, cars, vacuums, cameras, scenes, locks and the intercom history. |
 | **Music** | Music Assistant: what's playing, speakers and the library. |
-| **Settings** | Tap the clock in the header: screen and sound, theme (light, dark, automatic), doorbell tones, the voices the assistant recognises. |
+| **Settings** | Tap the clock in the header: screen and sound, language, theme (light, dark, automatic), the intercom's tones (or that it's off), the voices the assistant recognises, the browser's settings, and the board (restart, shut down). |
 
 ## Assistant (Nabu)
 
@@ -36,16 +36,19 @@ A recipe one step at a time, large enough to read from across the kitchen. Open 
 
 ## Messages
 
-Messages left by voice ("leave a message for Ana: dinner is in the oven", or "… for everyone").
+Messages for the family, left by voice ("leave a message for Ana: dinner is in the oven", or "… for everyone") or written by hand: *Write a message…* in Lists › Messages asks who it's for, the text, who it's from and whether it also goes to their phone.
 
 - **In Lists › Messages:** who each one is for, who left it, when, and whether it has been seen. Each message is deleted after 7 days.
-- **When the screen wakes:** while one is unseen, a modal opens. *Visto* marks it seen on every screen; *Mais tarde* closes it until the next wake.
+- **When the screen wakes:** while one is unseen, a modal opens. *Seen* marks it seen on every screen; *Later* closes it until the next wake.
 - **Exceptions:** a doorbell ring comes first. The wake word shows the message in the Assistant instead.
-- **Phones:** recados also go to the person's phone ([[Home Assistant integration]]).
+- **Phones:** messages also go to the person's phone ([[Home Assistant integration]]).
 
 ## Browser
 
 A web browser in a window: floating (drag and resize), modal or full screen. It has its own volume, favourites and recent pages. *Minimise* turns it into a bubble while the page and its sound go on.
+
+- **Settings › Web browser › Browser settings:** the home page (favourites and search, Home Assistant, or an address of your own), the search engine (DuckDuckGo, Google, Bing or Ecosia) and how it opens by default. The browser always opens that way; the bar can still switch it.
+- **⋮ menu:** *Add to a meal* puts the page in the meal plan with its link (the dish comes from the page title; it warns before replacing a planned meal), *Send to phone* sends it to a household member's phone, and *Home page*.
 
 ## The screen in Home Assistant
 

@@ -1,14 +1,18 @@
 The **ByteHomeDash** integration (`custom_components/bytehomedash`) is the screens' home in Home Assistant. It does three things:
 
 - **The settings panel** (*ByteHomeDash* in the sidebar, admins only): every entity the screens show is chosen here.
-- **A shared store:** what the screens edit themselves (meal plan, tasks, recados, doorbell history) lives in Home Assistant's storage, so every screen shows the same. It is never kept on one screen only.
+- **A shared store:** what the screens edit themselves (meal plan, tasks, messages, doorbell history) lives in Home Assistant's storage, so every screen shows the same. It is never kept on one screen only.
 - **Tools for the conversation agent:** see [[Voice assistant]].
 
 ## Install
 
-1. In HACS, add `https://github.com/jgvsaramago/bytehomedash` as a **custom repository** (type *Integration*) and download **ByteHomeDash**.
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jgvsaramago&repository=bytehomedash&category=integration)
+
+1. Click the button above to open ByteHomeDash in HACS, and download it. Or, by hand: in HACS, add `https://github.com/jgvsaramago/bytehomedash` as a **custom repository** (type *Integration*) and download **ByteHomeDash**.
 2. Restart Home Assistant.
-3. Go to *Settings → Devices & services → Add integration → ByteHomeDash*. There is nothing to fill in.
+3. Add the integration: click the button below, or go to *Settings → Devices & services → Add integration → ByteHomeDash*. There is nothing to fill in.
+
+   [![Open your Home Assistant instance and start setting up ByteHomeDash.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=bytehomedash)
 
 HACS offers updates when a new [release](https://github.com/jgvsaramago/bytehomedash/releases) comes out. Update the app on the screens to the same release ([[Updating]]).
 

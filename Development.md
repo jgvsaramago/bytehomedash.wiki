@@ -46,6 +46,20 @@ Format with `dart format -l 160`.
 
 The script tags `vX.Y.Z`. GitHub Actions then builds the app on an arm64 runner and publishes the release with the bundles, their checksums and the changelog section as notes.
 
+## How some pieces work
+
+**Web results as cards.** The conversation agent finds pages with its own web search. The integration's `show_web_results(urls)` tool (`llm_api.py`) reads each page's own data, schema.org JSON-LD or else its Open Graph preview (`web_cards.py`), and sends the cards to the screen whose voice satellite asked (matched by name), or for a typed request to the screen with the Assistant open. Nothing on a card is written by the agent. `open_result(n)` opens one.
+
+**Sending to a phone.** `phones.py` finds a member's phone from their Home Assistant person (panel → People → *Person in Home Assistant*, or the person with the same name): its Companion app device trackers give the `notify.mobile_app_*` service.
+
+**Speaker identification.**
+- Recognition runs in the Linux Voice Assistant fork (`linux_voice_assistant/speaker_id`, see its `docs/speaker_identification.md`): TitaNet-small on the CPU, at the end of speech while Home Assistant transcribes.
+- Each run is reported as the event `esphome.lva_speaker` (pending, then the result) with the satellite's device id.
+- The integration (`speakers.py`) keeps the latest result per satellite, waits up to 2 s for a pending one when the agent starts its turn, and adds who is speaking (and their calendar and to-do list) to that turn's instructions. It also tells the satellite's screen.
+- Enrolling from the screen (`lib/src/services/voice_enrolment.dart`) runs the voice assistant's own CLI, `python -m linux_voice_assistant.speaker_id --json`, which also works by hand over SSH.
+
+**Credentials storage.** The Home Assistant URL and token are kept with `shared_preferences`, not `flutter_secure_storage`: its Linux backend needs a D-Bus secret service (gnome-keyring, kwallet…) that a kiosk doesn't run, and it has no web implementation. The screen is a single-user, physically secured panel; secrets the board needs are in `/etc/bytehomedash.env` (root, mode 600).
+
 ## Contributing
 
 Issues and pull requests are welcome. Keep personal data out of the repository: names, addresses, tokens and real entity ids. Machine-specific values go in `/etc/bytehomedash.env`.

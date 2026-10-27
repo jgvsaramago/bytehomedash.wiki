@@ -6,12 +6,12 @@
 
 - **The household at a glance:** the house, this week's calendar, today's tasks, meals and shopping list.
 - **Pages:** Calendar, Tasks, Meals, Lists, House and Music. House covers rooms, climate, energy, cars, vacuums and cameras.
-- **Intercom:** answer a Hikvision door station from the screen, with live video, two-way audio and door opening. Every ring is kept in a call history with a picture.
-- **Voice assistant on screen (Nabu):** the answer appears as it's spoken, and web results show as cards. You can send pages to a phone, follow recipes in Cooking mode and leave messages for the family for the family. It also recognises who is speaking.
+- **Intercom (optional):** answer a Hikvision door station from the screen, with live video, two-way audio and door opening. Every ring is kept in a call history with a picture.
+- **Voice assistant on screen (Nabu):** the answer appears as it's spoken, and web results show as cards. You can send pages to a phone, follow recipes in Cooking mode and leave messages for the family. It also recognises who is speaking.
 - **A browser:** floating, modal or full screen, with its own volume.
 - **The screen in Home Assistant:** brightness, on/off, theme, volume and the board's sensors, over MQTT.
 
-The interface is in European Portuguese.
+The interface is in English and Portuguese, and follows Home Assistant's language. More languages are welcome: see [CONTRIBUTING.md](https://github.com/jgvsaramago/bytehomedash/blob/main/CONTRIBUTING.md).
 
 ## How it fits together
 
@@ -19,7 +19,7 @@ The interface is in European Portuguese.
 |---|---|---|
 | **App** | the board | The Flutter app the screen shows. It connects to Home Assistant over its WebSocket API. |
 | **Integration** | Home Assistant | The settings panel in the sidebar and the store the screens share. It also adds tools for the conversation agent. |
-| **Board setup** | the board | `device/setup.sh`: OS packages, flutter-pi, services, audio, voice assistant and intercom pieces. |
+| **Board setup** | the board | `device/setup.sh`: OS packages, flutter-pi, services, audio, voice assistant and, for a screen with an intercom, its pieces. |
 
 The app never looks for entities by itself. Every entity it shows is chosen in the integration's panel, which fills in best guesses on first start.
 

@@ -2,6 +2,20 @@ The screen can answer a **Hikvision** video intercom on its own, without Home As
 
 Tested with a DS-KV8413 door station and a DS-KH8350 indoor station. Other Hikvision models that speak the same protocols may work.
 
+## Optional
+
+The intercom is optional, per screen. A screen without one works fully; it simply has no door:
+
+- **Home:** the first of the House cameras takes the door's place.
+- **House:** the Security section shows only the cameras, the first one wider.
+- **Settings:** the Intercom section says it's off and where to set it up.
+- **Voice assistant:** "who rang?" answers that no screen has an intercom, and "show the door" does nothing.
+- **Setup:** `setup.sh` doesn't install the Hikvision SDK and leaves the network alone.
+
+**To add it later:** set up the network and the settings below, re-run `setup.sh` (it installs the SDK once `INDOOR_HOST` is set) and restart the app. **To remove it:** delete or comment out the `DOOR_*`, `INDOOR_*` and `SIP_*` lines and restart the app.
+
+What decides it is `DOOR_HOST` in `/etc/bytehomedash.env`: with it, the screen has an intercom; without it, it doesn't.
+
 ## What it does
 
 - **Ringing:** the screen registers with the indoor station as an **indoor extension** over SIP. A ring arrives as a SIP call, wakes the screen and shows the door.
@@ -46,6 +60,6 @@ Then `sudo systemctl restart bytehomedash`. A red banner on the screen tells you
 
 The SDK is Hikvision's proprietary library, so it isn't in the repository. Hikvision publishes it only for x86 Linux and Windows, not for 64-bit ARM.
 
-`setup.sh` downloads the aarch64 build from [pergolafabio/Hikvision-Addons](https://github.com/pergolafabio/Hikvision-Addons), pinned to one commit and checked file by file against `device/hcnetsdk/SHA256SUMS`. It installs it to `/opt/hcnetsdk`. Set `HIK_SDK=0` to skip it.
+`setup.sh` downloads the aarch64 build from [pergolafabio/Hikvision-Addons](https://github.com/pergolafabio/Hikvision-Addons), pinned to one commit and checked file by file against `device/hcnetsdk/SHA256SUMS`. It installs it to `/opt/hcnetsdk`, but only for a screen with an intercom (`INDOOR_HOST` set, or `INTERCOM_ADDR` given). `HIK_SDK=1` installs it anyway, `HIK_SDK=0` never.
 
 Without the SDK, rings still arrive over SIP. The screen just can't tell when someone answered on the indoor station.
