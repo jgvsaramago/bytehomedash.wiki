@@ -1,6 +1,6 @@
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H6L329JLEM)
 
-**ByteHomeDash** turns a small Linux board and a portrait touch monitor into a wall-mounted home screen for [Home Assistant](https://www.home-assistant.io/). It runs a Flutter app full screen with [flutter-pi](https://github.com/ardera/flutter-pi), with no desktop underneath. A companion Home Assistant integration lets you configure it from Home Assistant.
+**ByteHomeDash** joins the family wall panel (shared calendar, meals, tasks, shopping list, messages) and the smart home dashboard in one screen. It turns a small Linux board and a portrait touch monitor into a wall-mounted home screen for [Home Assistant](https://www.home-assistant.io/). It runs a Flutter app full screen with [flutter-pi](https://github.com/ardera/flutter-pi), with no desktop underneath. A companion Home Assistant integration lets you configure it from Home Assistant.
 
 ## What it does
 
